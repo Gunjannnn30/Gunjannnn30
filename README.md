@@ -4,8 +4,8 @@
 
 <!-- Interactive Terminal Banner (Full Width & Clickable) -->
 <a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="24.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.linkedin.com/in/gunjan-jain30" title="LinkedIn: gunjan-jain30" target="_blank"><img width="24.8%" alt="LinkedIn" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_linkedin_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="24.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="24.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a>
-
 </div>
+
 <img width="2124" height="478" alt="heading" src="https://github.com/user-attachments/assets/9d019b4d-cd4d-4210-84dc-767e5e557a02" />
 <div align="center">
   <a href="https://github.com/Gunjannnn30/RAG-Pipeline-Hybrid-Search" target="_blank" title="Explore RAG Pipeline Repository & Benchmarks">
