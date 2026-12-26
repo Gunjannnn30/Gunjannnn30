@@ -1,25 +1,85 @@
 <div align="center">
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1470ae36-51cd-4c3b-aa15-728282a7a236" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg" />
+  <img src="./assets/hero.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work. Sixteen projects, 886 contributions in 2026, read 26 December 2026." />
+</picture>
 
-<!-- Interactive Terminal Banner (Full Width & Clickable) -->
-<a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="24.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.linkedin.com/in/gunjan-jain30" title="LinkedIn: gunjan-jain30" target="_blank"><img width="24.8%" alt="LinkedIn" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_linkedin_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="24.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="24.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a><a href="https://gunjannnn30.github.io/" title="Portfolio: gunjannnn30.github.io" target="_blank"><img width="99.2%" alt="Portfolio" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/connect_portfolio_bar.png" /></a>
 </div>
 
 <div align="center">
 
-**I build AI products end to end, then write up how they work.**<br/>
-<sub>Computer Science student, AI &amp; Data Science · Dehradun, India</sub>
+<a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="24.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.linkedin.com/in/gunjan-jain30" title="LinkedIn: gunjan-jain30" target="_blank"><img width="24.8%" alt="LinkedIn" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_linkedin_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="24.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="24.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a><a href="https://gunjannnn30.github.io/" title="Portfolio: gunjannnn30.github.io" target="_blank"><img width="99.2%" alt="Portfolio" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/connect_portfolio_bar.png" /></a>
+</div>
+
+<div align="center">
+<sub><a href="#now">Now</a> &nbsp;·&nbsp; <a href="#how-i-work">How I work</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
+</div>
+
+<br/>
+
+I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing rather than a slice of it: the retrieval, the service behind it, and the interface in front of it. Then I write down what it does and what it cost, because a demo nobody can explain is not finished work.
+
+Sixteen projects so far. Each one has a live link or its source, a case file with the code that does the work, and numbers I can point at instead of adjectives.
+
+<br/>
+
+<a name="now"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-01-now-mobile.svg" />
+  <img src="./assets/sec-01-now.svg" width="100%" alt="Now: three things open on the bench" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/now-mobile.svg" />
+  <img src="./assets/now.svg" width="100%" alt="What is open on the bench: Kelvin Support, this portfolio, and the write-ups." />
+</picture>
 
 </div>
 
 <br/>
 
-<img width="2124" height="478" alt="heading" src="https://github.com/user-attachments/assets/9d019b4d-cd4d-4210-84dc-767e5e557a02" />
+<a name="how-i-work"></a>
 
 <div align="center">
-<sub>Sixteen projects. Every one has a live demo or the source, and a case file on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub>
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-02-how-i-work-mobile.svg" />
+  <img src="./assets/sec-02-how-i-work.svg" width="100%" alt="How I work: the rules the work follows" />
+</picture>
+
 </div>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/principles-mobile.svg" />
+  <img src="./assets/principles.svg" width="100%" alt="Three rules: numbers can be checked, the code is the proof, shipped end to end." />
+</picture>
+
+</div>
+
+<br/>
+
+<a name="projects"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-mobile.svg" />
+  <img src="./assets/sec-03-projects.svg" width="100%" alt="Projects: sixteen, each with a case file" />
+</picture>
+
+</div>
+
+<div align="center"><sub>Every cover opens the live site or the source. The case file behind each one, with the code that does the work, is on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
@@ -83,13 +143,22 @@
 <div align="center"><sub><b>15 · Headspace</b> &nbsp;·&nbsp; TypeScript, React, Vite, Browser localStorage &nbsp;·&nbsp; <a href="https://headspace-ai.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/headspace">Code</a></sub></div>
 
 <br/>
-<a href="https://gunjannnn30.github.io/sdlc-auto-reply-system/"><img width="100%" alt="Kelvin Support — Reads a support inbox and drafts each reply: triage, personal data masked, then a policy check before anyone sends it." src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/cover-sdlc.svg" /></a>
+<a href="https://gunjannnn30.github.io/sdlc-auto-reply-system/"><img width="100%" alt="Kelvin Support — Reads a support inbox and drafts each reply: triage, personal data masked, then a policy check before anyone sends it." src="https://gunjannnn30.github.io/cover-sdlc.svg" /></a>
 <div align="center"><sub><b>16 · Kelvin Support</b> &nbsp;·&nbsp; Python, GitHub Actions, Vanilla JS &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/sdlc-auto-reply-system/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sdlc-auto-reply-system">Code</a></sub></div>
 
 <br/>
 <br/>
 
-<img width="1986" height="283" alt="github" src="https://github.com/user-attachments/assets/bdfee20f-e0df-4fd7-8aad-1ee5b6b53ccc" />
+<a name="stack"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-04-stack-mobile.svg" />
+  <img src="./assets/sec-04-stack.svg" width="100%" alt="Stack: what I build with" />
+</picture>
+
+</div>
 
 ### `├─[ LANGUAGES ]────────────────────────────`
 
@@ -146,28 +215,79 @@
 
 <br/>
 
+<br/>
+
+<a name="activity"></a>
+
 <div align="center">
-  <a href="https://substack.com/@gunjanjain30" target="_blank" title="Check my work on Substack — Gunjan Jain">
-    <img width="100%" alt="What I'm Working On — Building toward AI Engineering" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/what-im-working-on.png" />
-  </a>
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-05-activity-mobile.svg" />
+  <img src="./assets/sec-05-activity.svg" width="100%" alt="Activity: read from GitHub, dated" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg" />
+  <img src="./assets/activity.svg" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
+</picture>
+
+</div>
+
+<br/>
+
+<a name="writing"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-06-writing-mobile.svg" />
+  <img src="./assets/sec-06-writing.svg" width="100%" alt="Writing: where I explain the work" />
+</picture>
+
+</div>
+
+I write up the decisions behind each build while they are still fresh, on [Substack](https://substack.com/@gunjanjain30), and post the shorter builds as a series on [Instagram](https://www.instagram.com/gunjan.decodes/).
+
+<div align="center">
+
+[![Substack](https://img.shields.io/badge/Substack-gunjanjain30-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@gunjanjain30)
+[![Instagram](https://img.shields.io/badge/Instagram-gunjan.decodes-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gunjan.decodes/)
+
+</div>
+
+<br/>
+
+<a name="contact"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-07-contact-mobile.svg" />
+  <img src="./assets/sec-07-contact.svg" width="100%" alt="Contact: the fastest ways to reach me" />
+</picture>
+
+</div>
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/gunjan.workbusiness%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gunjan.workbusiness@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gunjan--jain30-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-jain30)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gunjannnn30.github.io-7EE7C1?style=for-the-badge&logo=githubpages&logoColor=black)](https://gunjannnn30.github.io/)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-E9C9A2?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://gunjannnn30.github.io/Gunjan_Jain_Resume.pdf)
+
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://github.com/Gunjannnn30" target="_blank" title="Total Profile Views">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=Gunjannnn30.Gunjannnn30&left_color=%23000D16&right_color=%2300F5A0&left_text=TOTAL%20PROFILE%20VIEWS" height="28" alt="Total Profile Views" />
-  </a>
-</div>
 
-<br/>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/footer-mobile.svg" />
+  <img src="./assets/footer.svg" width="100%" alt="Every number here is dated and can be checked. gunjannnn30.github.io. README rebuilt 26 December 2026." />
+</picture>
 
-<div align="center">
-  <a href="https://github.com/Gunjannnn30?tab=repositories" target="_blank" title="View Gunjan's Contribution Streak & Telemetry">
-    <img src="https://streak-stats.demolab.com/?user=Gunjannnn30&background=000D16&border=00D2FF&stroke=0077B5&ring=FF4B91&fire=00F5A0&currStreakLabel=00F5A0&currStreakNum=FF4B91&sideNums=00D2FF&sideLabels=94A3B8&dates=64748B&border_radius=8" height="195" alt="Gunjan's Commit Streak & Total Contributions" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Gunjannnn30?tab=repositories" target="_blank" title="View Most Used Languages">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gunjannnn30&layout=compact&bg_color=000D16&border_color=00D2FF&title_color=FF4B91&text_color=94A3B8&border_radius=8" height="195" alt="Top Languages" />
-  </a>
 </div>
