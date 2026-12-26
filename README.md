@@ -109,15 +109,6 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-05-numbers-mobile.svg" />
-  <img src="./assets/sec-05-numbers.svg" width="100%" alt="Numbers: read from GitHub, live" />
-</picture>
-
-</div>
-
-<div align="center">
-
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=blue_green" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" />
 
 </div>
