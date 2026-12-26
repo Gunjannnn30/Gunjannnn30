@@ -28,8 +28,8 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 <div align="center">
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/now-v2-mobile.svg" />
-  <img src="./assets/now-v2.svg" width="100%" alt="What is open on the bench: this portfolio and the write-ups." />
+  <source media="(max-width: 700px)" srcset="./assets/now-v3-mobile.svg" />
+  <img src="./assets/now-v3.svg" width="100%" alt="What is open on the bench: this portfolio and the write-ups." />
 </picture></a>
 
 </div>
