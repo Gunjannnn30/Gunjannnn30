@@ -9,8 +9,14 @@
 
 <div align="center">
 
-<a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="32.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="32.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="32.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a><a href="https://gunjannnn30.github.io/" title="Portfolio: gunjannnn30.github.io" target="_blank"><img width="99.2%" alt="Portfolio" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/connect_portfolio_bar.png" /></a>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/connect-mobile.svg" />
+  <img src="./assets/connect.svg" width="100%" alt="Connect: email gunjan.workbusiness@gmail.com, Instagram @gunjan.decodes, Substack @gunjanjain30, portfolio gunjannnn30.github.io." />
+</picture>
+
 </div>
+
+<div align="center"><sub><a href="mailto:gunjan.workbusiness@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gunjan.decodes">Instagram</a> &nbsp;·&nbsp; <a href="https://substack.com/@gunjanjain30">Substack</a> &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/">Portfolio</a></sub></div>
 
 <div align="center">
 <sub><a href="#now">Now</a> &nbsp;·&nbsp; <a href="#how-i-work">How I work</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
