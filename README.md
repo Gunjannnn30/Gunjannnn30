@@ -139,7 +139,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 
 
-### `├─[ LANGUAGES ]────────────────────────────`
+### `├─[ LANGUAGES ]──────────`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -148,7 +148,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### `├─[ FRONTEND ]────────────────────────────`
+### `├─[ FRONTEND ]──────────`
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -156,7 +156,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
-### `├─[ BACKEND ]────────────────────────────`
+### `├─[ BACKEND ]──────────`
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -164,7 +164,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-### `├─[ DATA & RETRIEVAL ]────────────────────────────`
+### `├─[ DATA & RETRIEVAL ]──────────`
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -174,7 +174,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![RAG](https://img.shields.io/badge/RAG%20pipeline-7EE7C1?style=for-the-badge&logoColor=black)
 ![Vector search](https://img.shields.io/badge/Vector%20search-1F6FEB?style=for-the-badge)
 
-### `├─[ AI & GENAI ]────────────────────────────`
+### `├─[ AI & GENAI ]──────────`
 
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -185,7 +185,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![CLIP](https://img.shields.io/badge/CLIP-5C3EE8?style=for-the-badge)
 ![scikit-learn](https://img.shields.io/badge/scikit-learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### `├─[ SHIPPING & TESTING ]────────────────────────────`
+### `├─[ SHIPPING & TESTING ]──────────`
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
