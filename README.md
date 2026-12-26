@@ -183,7 +183,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/footer-v3-mobile.svg" />
-  <img src="./assets/footer-v3.svg" width="100%" alt="gunjannnn30.github.io. README rebuilt 26 December 2026." />
+  <img src="./assets/footer-v3.svg" width="100%" alt="gunjannnn30.github.io. Every figure on this page is drawn live." />
 </picture></a>
 
 </div>
