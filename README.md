@@ -219,7 +219,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 </div>
 
-<div align="center"><sub>Profile views, counted from 26 December 2026. GitHub does not publish a view count for profiles, so this is a third-party counter and it starts at zero today.</sub></div>
+<div align="center"><sub>Profile views, from a third-party counter. GitHub does not publish a view count for profiles, so this one is not GitHub's own number.</sub></div>
 
 <div align="center">
 
