@@ -102,7 +102,6 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 </div>
 
-<div align="center"><sub>The same list as badges, if you scan for logos instead of words.</sub></div>
 
 
 
@@ -119,13 +118,13 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=github_dark" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=blue_green" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" />
 
 </div>
 
 <div align="center">
 
-<img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gunjannnn30&theme=github_dark" alt="Live GitHub stats for Gunjannnn30: commits, pull requests, issues, stars" /> <img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gunjannnn30&theme=github_dark" alt="Live language breakdown by repository for Gunjannnn30" />
+<img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gunjannnn30&theme=blue_green" alt="Live GitHub stats for Gunjannnn30: commits, pull requests, issues, stars" /> <img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gunjannnn30&theme=blue_green" alt="Live language breakdown by repository for Gunjannnn30" />
 
 </div>
 
