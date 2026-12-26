@@ -1,41 +1,41 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/hero-mobile.svg" />
-  <img src="./assets/hero.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work. Sixteen projects, 886 contributions in 2026, read 26 December 2026." />
-</picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/hero-v3-mobile.svg" />
+  <img src="./assets/hero-v3.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work." />
+</picture></a>
 
 </div>
 
 <div align="center">
 
-<picture>
+<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/connect-mobile.svg" />
   <img src="./assets/connect.svg" width="100%" alt="Connect: email gunjan.workbusiness@gmail.com, Instagram @gunjan.decodes, Substack @gunjanjain30, portfolio gunjannnn30.github.io." />
-</picture>
+</picture></a>
 
 </div>
 
 <div align="center"><sub><a href="mailto:gunjan.workbusiness@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gunjan.decodes">Instagram</a> &nbsp;·&nbsp; <a href="https://substack.com/@gunjanjain30">Substack</a> &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/">Portfolio</a></sub></div>
 
 <div align="center">
-<sub><a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
+<sub><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
 </div>
 
 <br/>
 
 I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing rather than a slice of it: the retrieval, the service behind it, and the interface in front of it. Then I write down what it does and what it cost, because a demo nobody can explain is not finished work.
 
-Sixteen projects so far. Each one has a live link or its source, a case file with the code that does the work, and numbers I can point at instead of adjectives.
+Fifteen projects so far. Each one has a live link or its source, a case file with the code that does the work, and numbers I can point at instead of adjectives.
 
 <br/>
 
 <div align="center">
 
-<picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/now-mobile.svg" />
   <img src="./assets/now.svg" width="100%" alt="What is open on the bench: Kelvin Support, this portfolio, and the write-ups." />
-</picture>
+</picture></a>
 
 </div>
 
@@ -43,16 +43,31 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/principles-mobile.svg" />
   <img src="./assets/principles.svg" width="100%" alt="Three rules: numbers can be checked, the code is the proof, shipped end to end." />
-</picture>
+</picture></a>
 
 </div>
 
 <br/>
 
-<div align="center"><sub>Six of the sixteen, picked for how much of the system they carry: retrieval, models, safety and the interface. The other ten are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+<div align="center"><sub>Six of the fifteen, picked for how much of the system they carry: retrieval, models, safety and the interface. The other ten are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+
+<br/>
+
+<a name="projects"></a>
+
+<div align="center">
+
+<a href="#projects"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-v2-mobile.svg" />
+  <img src="./assets/sec-03-projects-v2.svg" width="100%" alt="Projects: the six with the most depth" />
+</picture></a>
+
+</div>
+
+<div align="center"><sub>Six of the fifteen, picked for how much of the system they carry. The other nine are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
@@ -86,19 +101,19 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-04-skills-mobile.svg" />
   <img src="./assets/sec-04-skills.svg" width="100%" alt="Skills: what I build with, by area" />
-</picture>
+</picture></a></a>
 
 </div>
 
 <div align="center">
 
-<picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/skills-mobile.svg" />
   <img src="./assets/skills.svg" width="100%" alt="Skills by area: retrieval and RAG (hybrid search, reranking, embeddings, chunking, citations, ChromaDB); models and APIs (LLM APIs, Ollama, Gemini, Whisper, CLIP and CLAP, prompt design); evaluation and safety (PII masking, policy checks, hash-chained audit log, anomaly detection, deterministic fallback); backend (Python, FastAPI, Node.js, PostgreSQL, Prisma, SQLite, Alembic); frontend (React, TypeScript, Next.js, Vite, Tailwind, React Three Fiber, Recharts); shipping (Docker, GitHub Actions, Vercel, Railway, GitHub Pages, MCP)." />
-</picture>
+</picture></a>
 
 </div>
 
@@ -109,25 +124,25 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=blue_green" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" />
+<a href="https://github.com/Gunjannnn30" target="_blank"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=blue_green" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" /></a>
 
 </div>
 
 <div align="center">
 
-<img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gunjannnn30&theme=blue_green" alt="Live GitHub stats for Gunjannnn30: commits, pull requests, issues, stars" /> <img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gunjannnn30&theme=blue_green" alt="Live language breakdown by repository for Gunjannnn30" />
+<a href="https://github.com/Gunjannnn30" target="_blank"><img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gunjannnn30&theme=blue_green" alt="Live GitHub stats for Gunjannnn30: commits, pull requests, issues, stars" /></a> <a href="https://github.com/Gunjannnn30?tab=repositories" target="_blank"><img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gunjannnn30&theme=blue_green" alt="Live language breakdown by repository for Gunjannnn30" /></a>
 
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=Gunjannnn30&theme=dark&background=080A0F&border=30363D&ring=7EE7C1&fire=E9C9A2&currStreakLabel=7EE7C1&sideLabels=B6B3AB&dates=8B8881" alt="Live streak and total contribution count for Gunjannnn30" />
+<a href="https://github.com/Gunjannnn30" target="_blank"><img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=Gunjannnn30&theme=dark&background=080A0F&border=30363D&ring=7EE7C1&fire=E9C9A2&currStreakLabel=7EE7C1&sideLabels=B6B3AB&dates=8B8881" alt="Live streak and total contribution count for Gunjannnn30" /></a>
 
 </div>
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Gunjannnn30&label=profile%20views&color=7ee7c1&style=flat-square" alt="Profile views" />
+<a href="https://github.com/Gunjannnn30" target="_blank"><img src="https://komarev.com/ghpvc/?username=Gunjannnn30&label=profile%20views&color=7ee7c1&style=flat-square" alt="Profile views" /></a>
 
 </div>
 
@@ -139,10 +154,10 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<picture>
+<a href="https://substack.com/@gunjanjain30" target="_blank"><a href="https://substack.com/@gunjanjain30"><picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-mobile.svg" />
   <img src="./assets/sec-07-writing.svg" width="100%" alt="Writing: where I explain the work" />
-</picture>
+</picture></a></a>
 
 </div>
 
@@ -161,10 +176,10 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 
 <div align="center">
 
-<picture>
+<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><a href="mailto:gunjan.workbusiness@gmail.com"><picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-mobile.svg" />
   <img src="./assets/sec-08-contact.svg" width="100%" alt="Contact: the fastest ways to reach me" />
-</picture>
+</picture></a></a>
 
 </div>
 
@@ -180,9 +195,9 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/footer-mobile.svg" />
-  <img src="./assets/footer.svg" width="100%" alt="Every number here is dated and can be checked. gunjannnn30.github.io. README rebuilt 26 December 2026." />
-</picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/footer-v3-mobile.svg" />
+  <img src="./assets/footer-v3.svg" width="100%" alt="Every number here is dated and can be checked. gunjannnn30.github.io. README rebuilt 26 December 2026." />
+</picture></a>
 
 </div>
