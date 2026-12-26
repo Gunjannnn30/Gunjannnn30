@@ -232,7 +232,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg" />
-  <img src="./assets/activity.svg" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
+  <img src="./assets/activity.svg?v=2" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
 </picture>
 
 </div>
