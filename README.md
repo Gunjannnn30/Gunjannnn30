@@ -1,9 +1,6 @@
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/hero-v4-mobile.svg" />
-  <img src="./assets/hero-v4.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work." />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work."  src="./assets/hero-v4.svg" /></a>
 
 </div>
 
@@ -29,10 +26,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-v3-mobile.svg" />
-  <img src="./assets/sec-03-projects-v3.svg" width="100%" alt="Projects: the six with the most depth" />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Projects: the six with the most depth"  src="./assets/sec-03-projects-v3.svg" /></a>
 
 </div>
 
@@ -70,19 +64,13 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-04-skills-v3-mobile.svg" />
-  <img src="./assets/sec-04-skills-v3.svg" width="100%" alt="Skills: what I build with, by area" />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Skills: what I build with, by area"  src="./assets/sec-04-skills-v3.svg" /></a>
 
 </div>
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/skills-mobile.svg" />
-  <img src="./assets/skills.svg" width="100%" alt="Skills by area: retrieval and RAG (hybrid search, reranking, embeddings, chunking, citations, ChromaDB); models and APIs (LLM APIs, Ollama, Gemini, Whisper, CLIP and CLAP, prompt design); evaluation and safety (PII masking, policy checks, hash-chained audit log, anomaly detection, deterministic fallback); backend (Python, FastAPI, Node.js, PostgreSQL, Prisma, SQLite, Alembic); frontend (React, TypeScript, Next.js, Vite, Tailwind, React Three Fiber, Recharts); shipping (Docker, GitHub Actions, Vercel, Railway, GitHub Pages, MCP)." />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Skills by area: retrieval and RAG (hybrid search, reranking, embeddings, chunking, citations, ChromaDB); models and APIs (LLM APIs, Ollama, Gemini, Whisper, CLIP and CLAP, prompt design); evaluation and safety (PII masking, policy checks, hash-chained audit log, anomaly detection, deterministic fallback); backend (Python, FastAPI, Node.js, PostgreSQL, Prisma, SQLite, Alembic); frontend (React, TypeScript, Next.js, Vite, Tailwind, React Three Fiber, Recharts); shipping (Docker, GitHub Actions, Vercel, Railway, GitHub Pages, MCP)."  src="./assets/skills.svg" /></a>
 
 </div>
 
@@ -92,10 +80,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-05-numbers-v3-mobile.svg" />
-  <img src="./assets/sec-05-numbers-v3.svg" width="100%" alt="Numbers: read live from GitHub" />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Numbers: read live from GitHub"  src="./assets/sec-05-numbers-v3.svg" /></a>
 
 </div>
 
@@ -129,10 +114,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-v3-mobile.svg" />
-  <img src="./assets/sec-07-writing-v3.svg" width="100%" alt="Writing: where I explain the work" />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Writing: where I explain the work"  src="./assets/sec-07-writing-v3.svg" /></a>
 
 </div>
 
@@ -149,10 +131,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-v3-mobile.svg" />
-  <img src="./assets/sec-08-contact-v3.svg" width="100%" alt="Contact: the fastest ways to reach me" />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Contact: the fastest ways to reach me"  src="./assets/sec-08-contact-v3.svg" /></a>
 
 </div>
 
@@ -168,9 +147,6 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/footer-v3-mobile.svg" />
-  <img src="./assets/footer-v3.svg" width="100%" alt="gunjannnn30.github.io. Every figure on this page is drawn live." />
-</picture></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="gunjannnn30.github.io. Every figure on this page is drawn live."  src="./assets/footer-v3.svg" /></a>
 
 </div>
