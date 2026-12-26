@@ -165,6 +165,8 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
 ![BM25 + rerank](https://img.shields.io/badge/BM25%20+%20rerank-A855F7?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG%20pipeline-7EE7C1?style=for-the-badge&logoColor=black)
+![Vector search](https://img.shields.io/badge/Vector%20search-1F6FEB?style=for-the-badge)
 
 ### `├─[ AI & GENAI ]────────────────────────────`
 
@@ -173,6 +175,7 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
 ![CLIP](https://img.shields.io/badge/CLIP-5C3EE8?style=for-the-badge)
 ![scikit-learn](https://img.shields.io/badge/scikit-learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
@@ -234,8 +237,8 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg" />
-  <img src="./assets/activity.svg?v=2" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
+  <source media="(max-width: 700px)" srcset="./assets/activity2-mobile.svg" />
+  <img src="./assets/activity2.svg" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
 </picture>
 
 </div>
