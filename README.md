@@ -9,14 +9,9 @@
 
 <div align="center">
 
-<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/connect-mobile.svg" />
-  <img src="./assets/connect.svg" width="100%" alt="Connect: email gunjan.workbusiness@gmail.com, Instagram @gunjan.decodes, Substack @gunjanjain30, portfolio gunjannnn30.github.io." />
-</picture></a>
+<a href="mailto:gunjan.workbusiness@gmail.com"><img src="./assets/tile-email.svg" width="32.3%" alt="Email gunjan.workbusiness@gmail.com" /></a><a href="https://www.instagram.com/gunjan.decodes"><img src="./assets/tile-insta.svg" width="32.3%" alt="Instagram @gunjan.decodes" /></a><a href="https://substack.com/@gunjanjain30"><img src="./assets/tile-substack.svg" width="32.3%" alt="Substack @gunjanjain30" /></a>
 
 </div>
-
-<div align="center"><sub><a href="mailto:gunjan.workbusiness@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gunjan.decodes">Instagram</a> &nbsp;·&nbsp; <a href="https://substack.com/@gunjanjain30">Substack</a> &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/">Portfolio</a></sub></div>
 
 <div align="center">
 <sub><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
@@ -24,28 +19,17 @@
 
 <br/>
 
-I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing rather than a slice of it: the retrieval, the service behind it, and the interface in front of it. Then I write down what it does and what it cost, because a demo nobody can explain is not finished work.
+I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing, not a slice of it: the retrieval, the service behind it, the interface in front of it.
 
-Fifteen projects so far. Each one has a live link or its source, a case file with the code that does the work, and numbers I can point at instead of adjectives.
-
-<br/>
-
-<div align="center">
-
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/now-mobile.svg" />
-  <img src="./assets/now.svg" width="100%" alt="What is open on the bench: Kelvin Support, this portfolio, and the write-ups." />
-</picture></a>
-
-</div>
+Fifteen projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
 
 <br/>
 
 <div align="center">
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/principles-mobile.svg" />
-  <img src="./assets/principles.svg" width="100%" alt="Three rules: numbers can be checked, the code is the proof, shipped end to end." />
+  <source media="(max-width: 700px)" srcset="./assets/now-v2-mobile.svg" />
+  <img src="./assets/now-v2.svg" width="100%" alt="What is open on the bench: this portfolio and the write-ups." />
 </picture></a>
 
 </div>
@@ -56,9 +40,9 @@ Fifteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<a href="#projects"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-v2-mobile.svg" />
-  <img src="./assets/sec-03-projects-v2.svg" width="100%" alt="Projects: the six with the most depth" />
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-v3-mobile.svg" />
+  <img src="./assets/sec-03-projects-v3.svg" width="100%" alt="Projects: the six with the most depth" />
 </picture></a>
 
 </div>
@@ -97,10 +81,10 @@ Fifteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-04-skills-mobile.svg" />
-  <img src="./assets/sec-04-skills.svg" width="100%" alt="Skills: what I build with, by area" />
-</picture></a></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-04-skills-v3-mobile.svg" />
+  <img src="./assets/sec-04-skills-v3.svg" width="100%" alt="Skills: what I build with, by area" />
+</picture></a>
 
 </div>
 
@@ -113,10 +97,18 @@ Fifteen projects so far. Each one has a live link or its source, a case file wit
 
 </div>
 
-
-
+<br/>
 
 <a name="numbers"></a>
+
+<div align="center">
+
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-05-numbers-v3-mobile.svg" />
+  <img src="./assets/sec-05-numbers-v3.svg" width="100%" alt="Numbers: read live from GitHub" />
+</picture></a>
+
+</div>
 
 <div align="center">
 
@@ -142,7 +134,7 @@ Fifteen projects so far. Each one has a live link or its source, a case file wit
 
 </div>
 
-<div align="center"><sub>Every card above is drawn by its service each time the page loads, so it follows GitHub's own counts instead of a number I typed. Two things worth knowing: the contribution calendar is a rolling twelve months, which is why it can differ from a calendar-year figure, and the views counter is a third-party badge, not a GitHub number.</sub></div>
+<div align="center"><sub>Every card is drawn by its service on each page load, so it follows GitHub's counts instead of a number I typed. The calendar is a rolling twelve months; the views badge is third-party.</sub></div>
 
 <br/>
 
@@ -150,14 +142,12 @@ Fifteen projects so far. Each one has a live link or its source, a case file wit
 
 <div align="center">
 
-<a href="https://substack.com/@gunjanjain30" target="_blank"><a href="https://substack.com/@gunjanjain30"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-mobile.svg" />
-  <img src="./assets/sec-07-writing.svg" width="100%" alt="Writing: where I explain the work" />
-</picture></a></a>
+<a href="https://substack.com/@gunjanjain30" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-v3-mobile.svg" />
+  <img src="./assets/sec-07-writing-v3.svg" width="100%" alt="Writing: where I explain the work" />
+</picture></a>
 
 </div>
-
-I write up the decisions behind each build while they are still fresh, on [Substack](https://substack.com/@gunjanjain30), and post the shorter builds as a series on [Instagram](https://www.instagram.com/gunjan.decodes/).
 
 <div align="center">
 
@@ -172,10 +162,10 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 
 <div align="center">
 
-<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><a href="mailto:gunjan.workbusiness@gmail.com"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-mobile.svg" />
-  <img src="./assets/sec-08-contact.svg" width="100%" alt="Contact: the fastest ways to reach me" />
-</picture></a></a>
+<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-v3-mobile.svg" />
+  <img src="./assets/sec-08-contact-v3.svg" width="100%" alt="Contact: the fastest ways to reach me" />
+</picture></a>
 
 </div>
 
@@ -193,7 +183,7 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/footer-v3-mobile.svg" />
-  <img src="./assets/footer-v3.svg" width="100%" alt="Every number here is live and can be checked. gunjannnn30.github.io." />
+  <img src="./assets/footer-v3.svg" width="100%" alt="gunjannnn30.github.io. README rebuilt 26 December 2026." />
 </picture></a>
 
 </div>
