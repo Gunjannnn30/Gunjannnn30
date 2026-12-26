@@ -193,7 +193,7 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/footer-v3-mobile.svg" />
-  <img src="./assets/footer-v3.svg" width="100%" alt="Every number here is dated and can be checked. gunjannnn30.github.io. README rebuilt 26 December 2026." />
+  <img src="./assets/footer-v3.svg" width="100%" alt="Every number here is live and can be checked. gunjannnn30.github.io." />
 </picture></a>
 
 </div>
