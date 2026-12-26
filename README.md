@@ -1,8 +1,8 @@
 <div align="center">
 
 <a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/hero-v3-mobile.svg" />
-  <img src="./assets/hero-v3.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work." />
+  <source media="(max-width: 700px)" srcset="./assets/hero-v4-mobile.svg" />
+  <img src="./assets/hero-v4.svg" width="100%" alt="Gunjan Jain. AI engineering, Dehradun, India. I build AI products end to end, then write up how they work." />
 </picture></a>
 
 </div>
@@ -22,17 +22,6 @@
 I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing, not a slice of it: the retrieval, the service behind it, the interface in front of it.
 
 Fifteen projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
-
-<br/>
-
-<div align="center">
-
-<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/now-v3-mobile.svg" />
-  <img src="./assets/now-v3.svg" width="100%" alt="What is open on the bench: this portfolio and the write-ups." />
-</picture></a>
-
-</div>
 
 <br/>
 
@@ -134,15 +123,13 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 </div>
 
-<div align="center"><sub>Every card is drawn by its service on each page load, so it follows GitHub's counts instead of a number I typed. The calendar is a rolling twelve months; the views badge is third-party.</sub></div>
-
 <br/>
 
 <a name="writing"></a>
 
 <div align="center">
 
-<a href="https://substack.com/@gunjanjain30" target="_blank"><picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-v3-mobile.svg" />
   <img src="./assets/sec-07-writing-v3.svg" width="100%" alt="Writing: where I explain the work" />
 </picture></a>
@@ -162,7 +149,7 @@ Fifteen projects so far, each with a live link or its source, a case file, and n
 
 <div align="center">
 
-<a href="mailto:gunjan.workbusiness@gmail.com" target="_blank"><picture>
+<a href="https://gunjannnn30.github.io/" target="_blank"><picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-v3-mobile.svg" />
   <img src="./assets/sec-08-contact-v3.svg" width="100%" alt="Contact: the fastest ways to reach me" />
 </picture></a>
