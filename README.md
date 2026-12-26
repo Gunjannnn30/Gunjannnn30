@@ -9,11 +9,11 @@
 
 <div align="center">
 
-<a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="24.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.linkedin.com/in/gunjan-jain30" title="LinkedIn: gunjan-jain30" target="_blank"><img width="24.8%" alt="LinkedIn" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_linkedin_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="24.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="24.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a><a href="https://gunjannnn30.github.io/" title="Portfolio: gunjannnn30.github.io" target="_blank"><img width="99.2%" alt="Portfolio" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/connect_portfolio_bar.png" /></a>
+<a href="mailto:gunjan.workbusiness@gmail.com" title="Email: gunjan.workbusiness@gmail.com" target="_blank"><img width="32.8%" alt="Email" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_email_v3.png" /></a><a href="https://www.instagram.com/gunjan.decodes?stkn=MTdqZXNvbWJxbDhwcg==" title="Instagram: @gunjan.decodes" target="_blank"><img width="32.8%" alt="Instagram" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_instagram_v3.png" /></a><a href="https://substack.com/@gunjanjain30" title="Substack: @gunjanjain30" target="_blank"><img width="32.8%" alt="Substack" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/terminal_slice_substack_v3.png" /></a><a href="https://gunjannnn30.github.io/" title="Portfolio: gunjannnn30.github.io" target="_blank"><img width="99.2%" alt="Portfolio" src="https://raw.githubusercontent.com/Gunjannnn30/Gunjannnn30/main/assets/connect_portfolio_bar.png" /></a>
 </div>
 
 <div align="center">
-<sub><a href="#now">Now</a> &nbsp;·&nbsp; <a href="#how-i-work">How I work</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
+<sub><a href="#now">Now</a> &nbsp;·&nbsp; <a href="#how-i-work">How I work</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
 </div>
 
 <br/>
@@ -74,91 +74,64 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-mobile.svg" />
-  <img src="./assets/sec-03-projects.svg" width="100%" alt="Projects: sixteen, each with a case file" />
+  <img src="./assets/sec-03-projects.svg" width="100%" alt="Projects: the six with the most depth" />
 </picture>
 
 </div>
 
-<div align="center"><sub>Every cover opens the live site or the source. The case file behind each one, with the code that does the work, is on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+<div align="center"><sub>Six of the sixteen, picked for how much of the system they carry: retrieval, models, safety and the interface. The other ten are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
 <a href="https://github.com/Gunjannnn30/RAG-Pipeline-Hybrid-Search"><img width="100%" alt="Document Search — Local document search combines semantic and keyword retrieval, reranks the best passages and cites each answer." src="https://gunjannnn30.github.io/cover-rag.svg" /></a>
-<div align="center"><sub><b>01 · Document Search</b> &nbsp;·&nbsp; Python, FastAPI, ChromaDB, Ollama &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/RAG-Pipeline-Hybrid-Search">Code</a></sub></div>
+<div align="center"><sub><b>01 · Document Search</b> &nbsp;·&nbsp; Python, FastAPI, ChromaDB, Ollama &nbsp;·&nbsp; hybrid retrieval, reranking, citations &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/RAG-Pipeline-Hybrid-Search">Code</a></sub></div>
 
 <br/>
 <a href="https://github.com/Gunjannnn30/fieldnote"><img width="100%" alt="Fieldnote — Searches manuals, photos and call audio, then attaches the relevant page, image region or audio span to each answer." src="https://gunjannnn30.github.io/cover-fieldnote.svg" /></a>
-<div align="center"><sub><b>02 · Fieldnote</b> &nbsp;·&nbsp; Python, CLIP, CLAP, Whisper, PostgreSQL &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/fieldnote">Code</a></sub></div>
+<div align="center"><sub><b>02 · Fieldnote</b> &nbsp;·&nbsp; Python, CLIP, CLAP, Whisper, PostgreSQL &nbsp;·&nbsp; multimodal retrieval across text, images and audio &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/fieldnote">Code</a></sub></div>
 
 <br/>
 <a href="https://sentinelai-iota-swart.vercel.app"><img width="100%" alt="SentinelAI — A model gateway with PII checks, policy-based routing and a hash-chained audit log." src="https://gunjannnn30.github.io/cover-sentinelai.svg" /></a>
-<div align="center"><sub><b>03 · SentinelAI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL, Alembic &nbsp;·&nbsp; <a href="https://sentinelai-iota-swart.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sentinelai">Code</a></sub></div>
-
-<br/>
-<a href="https://orbitory-omega.vercel.app"><img width="100%" alt="Orbitory — Two solar systems open into ten sourced company books, with downloadable PDFs and citations beside the story." src="https://gunjannnn30.github.io/cover-orbitory.svg" /></a>
-<div align="center"><sub><b>04 · Orbitory</b> &nbsp;·&nbsp; TypeScript, Next.js, Prisma, PostgreSQL &nbsp;·&nbsp; <a href="https://orbitory-omega.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/orbitory">Code</a></sub></div>
-
-<br/>
-<a href="https://pathforge-orcin.vercel.app"><img width="100%" alt="Pathforge — A learning game where a correct answer opens the next step." src="https://gunjannnn30.github.io/cover-pathforge.svg" /></a>
-<div align="center"><sub><b>05 · Pathforge</b> &nbsp;·&nbsp; TypeScript, Next.js, Prisma, PostgreSQL &nbsp;·&nbsp; <a href="https://pathforge-orcin.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/pathforge">Code</a></sub></div>
-
-<br/>
-<a href="https://git-trackpulse.vercel.app"><img width="100%" alt="TrackPulse — TrackPulse keeps GitHub traffic beyond the API's 14-day window and tracks follower changes by numeric ID." src="https://gunjannnn30.github.io/cover-trackpulse.svg" /></a>
-<div align="center"><sub><b>06 · TrackPulse</b> &nbsp;·&nbsp; TypeScript, Next.js, React, Recharts, GitHub API &nbsp;·&nbsp; <a href="https://git-trackpulse.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/Git-trackpulse">Code</a></sub></div>
-
-<br/>
-<a href="https://insync-ai-copilot.vercel.app"><img width="100%" alt="InSync — A call copilot for live microphone transcription, AI answers and browser-stored session notes." src="https://gunjannnn30.github.io/cover-insync.svg" /></a>
-<div align="center"><sub><b>07 · InSync</b> &nbsp;·&nbsp; TypeScript, React, Vite, Tailwind, Mermaid, Web Speech &nbsp;·&nbsp; <a href="https://insync-ai-copilot.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/insync-ai-copilot">Code</a></sub></div>
-
-<br/>
-<a href="https://gunjannnn30.github.io/composio-app-research/"><img width="100%" alt="100 Apps Research — I reviewed official documentation for 100 apps, then hand-checked 15." src="https://gunjannnn30.github.io/cover-composio.svg" /></a>
-<div align="center"><sub><b>08 · 100 Apps Research</b> &nbsp;·&nbsp; Python, Public documentation, Manual checks &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/composio-app-research/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/composio-app-research">Code</a></sub></div>
-
-<br/>
-<a href="https://skill2career-frontend.vercel.app/"><img width="100%" alt="Skill2Career — Matches skills and résumés to roles with Gemini, backed by deterministic rules for the fallback." src="https://gunjannnn30.github.io/cover-skill2career.svg" /></a>
-<div align="center"><sub><b>09 · Skill2Career</b> &nbsp;·&nbsp; JavaScript, React, Node.js, MongoDB, Gemini &nbsp;·&nbsp; <a href="https://skill2career-frontend.vercel.app/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/skill2career-engine">Code</a></sub></div>
+<div align="center"><sub><b>03 · SentinelAI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL, Alembic &nbsp;·&nbsp; PII checks, policy routing, tamper-evident audit log &nbsp;·&nbsp; <a href="https://sentinelai-iota-swart.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sentinelai">Code</a></sub></div>
 
 <br/>
 <a href="https://github.com/Gunjannnn30/mcp-security-gateway"><img width="100%" alt="MCP Security Gateway — A tool-call gateway prototype that checks permissions and flags anomalous activity, built as a final-year project." src="https://gunjannnn30.github.io/cover-mcp.svg" /></a>
-<div align="center"><sub><b>10 · MCP Security Gateway</b> &nbsp;·&nbsp; Python, MCP, Isolation Forest &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/mcp-security-gateway">Code</a></sub></div>
+<div align="center"><sub><b>04 · MCP Security Gateway</b> &nbsp;·&nbsp; Python, MCP, Isolation Forest &nbsp;·&nbsp; tool permissions and anomaly scoring on every call &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/mcp-security-gateway">Code</a></sub></div>
 
 <br/>
-<a href="https://github.com/Gunjannnn30/nexa"><img width="100%" alt="Nexa — I built a chat app for groups that want to host their own messages, files and discussions." src="https://gunjannnn30.github.io/cover-nexa.svg" /></a>
-<div align="center"><sub><b>11 · Nexa</b> &nbsp;·&nbsp; TypeScript, Next.js, Socket.IO, PostgreSQL &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/nexa">Code</a></sub></div>
+<a href="https://insync-ai-copilot.vercel.app"><img width="100%" alt="InSync — A call copilot for live microphone transcription, AI answers and browser-stored session notes." src="https://gunjannnn30.github.io/cover-insync.svg" /></a>
+<div align="center"><sub><b>05 · InSync</b> &nbsp;·&nbsp; TypeScript, React, Vite, Tailwind, Web Speech, Mermaid &nbsp;·&nbsp; live transcription and answers during a call &nbsp;·&nbsp; <a href="https://insync-ai-copilot.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/insync-ai-copilot">Code</a></sub></div>
 
 <br/>
-<a href="https://gunjannnn30.github.io/kafal-house-demo/"><img width="100%" alt="Kafal House — I made a sample website for a local café, where visitors can find hours, see the menu and start a booking from their phones." src="https://gunjannnn30.github.io/cover-kafal-house.svg" /></a>
-<div align="center"><sub><b>12 · Kafal House</b> &nbsp;·&nbsp; React, TypeScript, Vite, Tailwind &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/kafal-house-demo/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/kafal-house-demo">Code</a></sub></div>
-
-<br/>
-<a href="https://github.com/Gunjannnn30/gunjannnn30.github.io"><img width="100%" alt="This Portfolio — A one-page portfolio with a project rail, browser search, audio walkthroughs and case files." src="https://gunjannnn30.github.io/cover-this-site.svg" /></a>
-<div align="center"><sub><b>13 · This Portfolio</b> &nbsp;·&nbsp; React, TypeScript, Vite, Tailwind, React Three Fiber &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/gunjannnn30.github.io">Code</a></sub></div>
-
-<br/>
-<a href="https://rampart-production-bed0a908.up.railway.app"><img width="100%" alt="Rampart — A transparent practice app for scoring fictional payments, reviewing suspicious cases and recording decisions. Nothing connects to a real bank or moves real money." src="https://gunjannnn30.github.io/cover-rampart.svg" /></a>
-<div align="center"><sub><b>14 · Rampart</b> &nbsp;·&nbsp; Python, FastAPI, SQLite, HTML, CSS, JavaScript &nbsp;·&nbsp; <a href="https://rampart-production-bed0a908.up.railway.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/rampart">Code</a></sub></div>
-
-<br/>
-<a href="https://headspace-ai.vercel.app"><img width="100%" alt="Headspace — Shorten a long prompt and compare the result. Use a server-side AI rewrite or Quick Local Trim, which runs in the browser without uploading your text." src="https://gunjannnn30.github.io/cover-headspace.svg" /></a>
-<div align="center"><sub><b>15 · Headspace</b> &nbsp;·&nbsp; TypeScript, React, Vite, Browser localStorage &nbsp;·&nbsp; <a href="https://headspace-ai.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/headspace">Code</a></sub></div>
-
-<br/>
-<a href="https://gunjannnn30.github.io/sdlc-auto-reply-system/"><img width="100%" alt="Kelvin Support — Reads a support inbox and drafts each reply: triage, personal data masked, then a policy check before anyone sends it." src="https://gunjannnn30.github.io/cover-sdlc.svg" /></a>
-<div align="center"><sub><b>16 · Kelvin Support</b> &nbsp;·&nbsp; Python, GitHub Actions, Vanilla JS &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/sdlc-auto-reply-system/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sdlc-auto-reply-system">Code</a></sub></div>
+<a href="https://skill2career-frontend.vercel.app/"><img width="100%" alt="Skill2Career — Matches skills and résumés to roles with Gemini, backed by deterministic rules for the fallback." src="https://gunjannnn30.github.io/cover-skill2career.svg" /></a>
+<div align="center"><sub><b>06 · Skill2Career</b> &nbsp;·&nbsp; JavaScript, React, Node.js, MongoDB, Gemini &nbsp;·&nbsp; LLM matching with a rules-based fallback &nbsp;·&nbsp; <a href="https://skill2career-frontend.vercel.app/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/skill2career-engine">Code</a></sub></div>
 
 <br/>
 <br/>
 
-<a name="stack"></a>
+<a name="skills"></a>
 
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-04-stack-mobile.svg" />
-  <img src="./assets/sec-04-stack.svg" width="100%" alt="Stack: what I build with" />
+  <source media="(max-width: 700px)" srcset="./assets/sec-04-skills-mobile.svg" />
+  <img src="./assets/sec-04-skills.svg" width="100%" alt="Skills: what I build with, by area" />
 </picture>
 
 </div>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/skills-mobile.svg" />
+  <img src="./assets/skills.svg" width="100%" alt="Skills by area: retrieval and RAG (hybrid search, reranking, embeddings, chunking, citations, ChromaDB); models and APIs (LLM APIs, Ollama, Gemini, Whisper, CLIP and CLAP, prompt design); evaluation and safety (PII masking, policy checks, hash-chained audit log, anomaly detection, deterministic fallback); backend (Python, FastAPI, Node.js, PostgreSQL, Prisma, SQLite, Alembic); frontend (React, TypeScript, Next.js, Vite, Tailwind, React Three Fiber, Recharts); shipping (Docker, GitHub Actions, Vercel, Railway, GitHub Pages, MCP)." />
+</picture>
+
+</div>
+
+<div align="center"><sub>The same list as badges, if you scan for logos instead of words.</sub></div>
+
+
 
 ### `├─[ LANGUAGES ]────────────────────────────`
 
@@ -217,13 +190,13 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <br/>
 
-<a name="activity"></a>
+<a name="numbers"></a>
 
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-05-activity-mobile.svg" />
-  <img src="./assets/sec-05-activity.svg" width="100%" alt="Activity: read from GitHub, dated" />
+  <source media="(max-width: 700px)" srcset="./assets/sec-05-numbers-mobile.svg" />
+  <img src="./assets/sec-05-numbers.svg" width="100%" alt="Numbers: read from GitHub, dated" />
 </picture>
 
 </div>
@@ -231,8 +204,38 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/activity2-mobile.svg" />
-  <img src="./assets/activity2.svg" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
+  <source media="(max-width: 700px)" srcset="./assets/numbers-mobile.svg" />
+  <img src="./assets/numbers.svg" width="100%" alt="Where the code is: 8.0 MB of source across 17 public repositories, TypeScript 75.8%, Python 13.6%, JavaScript 3.8%, HTML 3.8%, CSS 2.7%, read from GitHub on 26 December 2026." />
+</picture>
+
+</div>
+
+<div align="center"><sub>Profile views, counted from 26 December 2026. GitHub does not publish a view count for profiles, so this is a third-party counter and it starts at zero today.</sub></div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Gunjannnn30&label=profile%20views&color=7ee7c1&style=flat-square" alt="Profile views since 26 December 2026" />
+
+</div>
+
+<br/>
+
+<a name="activity"></a>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/sec-06-activity-mobile.svg" />
+  <img src="./assets/sec-06-activity.svg" width="100%" alt="Activity: read from GitHub, dated" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg" />
+  <img src="./assets/activity.svg?v=2" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
 </picture>
 
 </div>
@@ -244,8 +247,8 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-06-writing-mobile.svg" />
-  <img src="./assets/sec-06-writing.svg" width="100%" alt="Writing: where I explain the work" />
+  <source media="(max-width: 700px)" srcset="./assets/sec-07-writing-mobile.svg" />
+  <img src="./assets/sec-07-writing.svg" width="100%" alt="Writing: where I explain the work" />
 </picture>
 
 </div>
@@ -266,8 +269,8 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 <div align="center">
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-07-contact-mobile.svg" />
-  <img src="./assets/sec-07-contact.svg" width="100%" alt="Contact: the fastest ways to reach me" />
+  <source media="(max-width: 700px)" srcset="./assets/sec-08-contact-mobile.svg" />
+  <img src="./assets/sec-08-contact.svg" width="100%" alt="Contact: the fastest ways to reach me" />
 </picture>
 
 </div>
@@ -275,7 +278,6 @@ I write up the decisions behind each build while they are still fresh, on [Subst
 <div align="center">
 
 [![Email](https://img.shields.io/badge/gunjan.workbusiness%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gunjan.workbusiness@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gunjan--jain30-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-jain30)
 [![Portfolio](https://img.shields.io/badge/Portfolio-gunjannnn30.github.io-7EE7C1?style=for-the-badge&logo=githubpages&logoColor=black)](https://gunjannnn30.github.io/)
 [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-E9C9A2?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://gunjannnn30.github.io/Gunjan_Jain_Resume.pdf)
 
