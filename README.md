@@ -19,7 +19,7 @@
 <div align="center"><sub><a href="mailto:gunjan.workbusiness@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gunjan.decodes">Instagram</a> &nbsp;·&nbsp; <a href="https://substack.com/@gunjanjain30">Substack</a> &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/">Portfolio</a></sub></div>
 
 <div align="center">
-<sub><a href="#now">Now</a> &nbsp;·&nbsp; <a href="#how-i-work">How I work</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
+<sub><a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#numbers">Numbers</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></sub>
 </div>
 
 <br/>
@@ -29,17 +29,6 @@ I'm Gunjan, a computer science student in Dehradun working toward AI engineering
 Sixteen projects so far. Each one has a live link or its source, a case file with the code that does the work, and numbers I can point at instead of adjectives.
 
 <br/>
-
-<a name="now"></a>
-
-<div align="center">
-
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-01-now-mobile.svg" />
-  <img src="./assets/sec-01-now.svg" width="100%" alt="Now: three things open on the bench" />
-</picture>
-
-</div>
 
 <div align="center">
 
@@ -52,17 +41,6 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 <br/>
 
-<a name="how-i-work"></a>
-
-<div align="center">
-
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-02-how-i-work-mobile.svg" />
-  <img src="./assets/sec-02-how-i-work.svg" width="100%" alt="How I work: the rules the work follows" />
-</picture>
-
-</div>
-
 <div align="center">
 
 <picture>
@@ -73,17 +51,6 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 </div>
 
 <br/>
-
-<a name="projects"></a>
-
-<div align="center">
-
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-03-projects-mobile.svg" />
-  <img src="./assets/sec-03-projects.svg" width="100%" alt="Projects: the six with the most depth" />
-</picture>
-
-</div>
 
 <div align="center"><sub>Six of the sixteen, picked for how much of the system they carry: retrieval, models, safety and the interface. The other ten are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
@@ -139,115 +106,42 @@ Sixteen projects so far. Each one has a live link or its source, a case file wit
 
 
 
-### `├─[ LANGUAGES ]──────────`
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### `├─[ FRONTEND ]──────────`
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-
-### `├─[ BACKEND ]──────────`
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-
-### `├─[ DATA & RETRIEVAL ]──────────`
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
-![BM25 + rerank](https://img.shields.io/badge/BM25%20+%20rerank-A855F7?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG%20pipeline-7EE7C1?style=for-the-badge&logoColor=black)
-![Vector search](https://img.shields.io/badge/Vector%20search-1F6FEB?style=for-the-badge)
-
-### `├─[ AI & GENAI ]──────────`
-
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
-![CLIP](https://img.shields.io/badge/CLIP-5C3EE8?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit-learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-### `├─[ SHIPPING & TESTING ]──────────`
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
-<br/>
-
-<br/>
-
 <a name="numbers"></a>
 
 <div align="center">
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-05-numbers-mobile.svg" />
-  <img src="./assets/sec-05-numbers.svg" width="100%" alt="Numbers: read from GitHub, dated" />
+  <img src="./assets/sec-05-numbers.svg" width="100%" alt="Numbers: read from GitHub, live" />
 </picture>
 
 </div>
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/numbers-mobile.svg" />
-  <img src="./assets/numbers.svg" width="100%" alt="Where the code is: 8.0 MB of source across 17 public repositories, TypeScript 75.8%, Python 13.6%, JavaScript 3.8%, HTML 3.8%, CSS 2.7%, read from GitHub on 26 December 2026." />
-</picture>
-
-</div>
-
-<div align="center"><sub>Profile views, from a third-party counter. GitHub does not publish a view count for profiles, so this one is not GitHub's own number.</sub></div>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Gunjannnn30&label=profile%20views&color=7ee7c1&style=flat-square" alt="Profile views since 26 December 2026" />
-
-</div>
-
-<br/>
-
-<a name="activity"></a>
-
-<div align="center">
-
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/sec-06-activity-mobile.svg" />
-  <img src="./assets/sec-06-activity.svg" width="100%" alt="Activity: read from GitHub, dated" />
-</picture>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gunjannnn30&theme=github_dark" alt="Live contribution calendar and totals for Gunjannnn30, drawn on every page load" />
 
 </div>
 
 <div align="center">
 
-<picture>
-  <source media="(max-width: 700px)" srcset="./assets/activity2-mobile.svg" />
-  <img src="./assets/activity2.svg" width="100%" alt="Every day of 2026 as one square: 886 contributions across 225 active days, read from GitHub on 26 December 2026. GitHub's own panel counts a rolling twelve months, 906 at the same read." />
-</picture>
+<img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gunjannnn30&theme=github_dark" alt="Live GitHub stats for Gunjannnn30: commits, pull requests, issues, stars" /> <img width="49.4%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gunjannnn30&theme=github_dark" alt="Live language breakdown by repository for Gunjannnn30" />
 
 </div>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=Gunjannnn30&theme=dark&background=080A0F&border=30363D&ring=7EE7C1&fire=E9C9A2&currStreakLabel=7EE7C1&sideLabels=B6B3AB&dates=8B8881" alt="Live streak and total contribution count for Gunjannnn30" />
+
+</div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Gunjannnn30&label=profile%20views&color=7ee7c1&style=flat-square" alt="Profile views" />
+
+</div>
+
+<div align="center"><sub>Every card above is drawn by its service each time the page loads, so it follows GitHub's own counts instead of a number I typed. Two things worth knowing: the contribution calendar is a rolling twelve months, which is why it can differ from a calendar-year figure, and the views counter is a third-party badge, not a GitHub number.</sub></div>
 
 <br/>
 
