@@ -38,8 +38,8 @@ Eighteen projects so far, each with a live link or its source, a case file, and 
 <div align="center"><sub><b>01 · Document Search</b> &nbsp;·&nbsp; Python, FastAPI, ChromaDB, Ollama &nbsp;·&nbsp; hybrid retrieval, reranking, citations &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/RAG-Pipeline-Hybrid-Search">Code</a></sub></div>
 
 <br/>
-<a href="https://github.com/Gunjannnn30/fieldnote"><img width="100%" alt="Fieldnote — Searches manuals, photos and call audio, then attaches the relevant page, image region or audio span to each answer." src="https://gunjannnn30.github.io/cover-fieldnote.svg" /></a>
-<div align="center"><sub><b>02 · Fieldnote</b> &nbsp;·&nbsp; Python, CLIP, CLAP, Whisper, PostgreSQL &nbsp;·&nbsp; multimodal retrieval across text, images and audio &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/fieldnote">Code</a></sub></div>
+<a href="https://gunjannnn30.github.io/fieldnote/"><img width="100%" alt="Fieldnote — Searches manuals, photos and call audio, then attaches the relevant page, image region or audio span to each answer." src="https://gunjannnn30.github.io/cover-fieldnote.svg" /></a>
+<div align="center"><sub><b>02 · Fieldnote</b> &nbsp;·&nbsp; Python, CLIP, CLAP, Whisper, PostgreSQL &nbsp;·&nbsp; multimodal retrieval across text, images and audio &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/fieldnote/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/fieldnote">Code</a></sub></div>
 
 <br/>
 <a href="https://sentinelai-iota-swart.vercel.app"><img width="100%" alt="SentinelAI — A model gateway with PII checks, policy-based routing and a hash-chained audit log." src="https://gunjannnn30.github.io/cover-sentinelai.svg" /></a>
