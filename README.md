@@ -18,7 +18,7 @@
 
 I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing, not a slice of it: the retrieval, the service behind it, the interface in front of it.
 
-Eighteen projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
+Nineteen projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
 
 <br/>
 
@@ -30,7 +30,7 @@ Eighteen projects so far, each with a live link or its source, a case file, and 
 
 </div>
 
-<div align="center"><sub>Seven of the eighteen, picked for how much of the system they carry. The other eleven are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+<div align="center"><sub>Seven of the nineteen, picked for how much of the system they carry. The other twelve are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
