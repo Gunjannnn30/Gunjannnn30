@@ -30,7 +30,7 @@ Eighteen projects so far, each with a live link or its source, a case file, and 
 
 </div>
 
-<div align="center"><sub>Six of the eighteen, picked for how much of the system they carry. The other twelve are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+<div align="center"><sub>Seven of the eighteen, picked for how much of the system they carry. The other eleven are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
@@ -56,6 +56,10 @@ Eighteen projects so far, each with a live link or its source, a case file, and 
 <br/>
 <a href="https://skill2career-frontend.vercel.app/"><img width="100%" alt="Skill2Career — Matches skills and résumés to roles with Gemini, backed by deterministic rules for the fallback." src="https://gunjannnn30.github.io/cover-skill2career.svg" /></a>
 <div align="center"><sub><b>06 · Skill2Career</b> &nbsp;·&nbsp; JavaScript, React, Node.js, MongoDB, Gemini &nbsp;·&nbsp; LLM matching with a rules-based fallback &nbsp;·&nbsp; <a href="https://skill2career-frontend.vercel.app/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/skill2career-engine">Code</a></sub></div>
+
+<br/>
+<a href="https://productsignal-web.vercel.app"><img width="100%" alt="ProductSignal AI — Turns raw customer feedback into semantic themes, evidence-backed insights, RICE priorities and versioned PRDs." src="./assets/cover-productsignal.svg" /></a>
+<div align="center"><sub><b>07 · ProductSignal AI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL + pgvector, Gemini &nbsp;·&nbsp; feedback in, semantic themes, insights, RICE priorities, versioned PRDs &nbsp;·&nbsp; <a href="https://productsignal-web.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/ProductSignal-AI">Code</a></sub></div>
 
 <br/>
 <br/>
