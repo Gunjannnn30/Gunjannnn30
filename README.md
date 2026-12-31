@@ -18,7 +18,7 @@
 
 I'm Gunjan, a computer science student in Dehradun working toward AI engineering. I build the whole thing, not a slice of it: the retrieval, the service behind it, the interface in front of it.
 
-Nineteen projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
+Twenty-three projects so far, each with a live link or its source, a case file, and numbers I can point at instead of adjectives.
 
 <br/>
 
@@ -30,7 +30,7 @@ Nineteen projects so far, each with a live link or its source, a case file, and 
 
 </div>
 
-<div align="center"><sub>Seven of the nineteen, picked for how much of the system they carry. The other twelve are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
+<div align="center"><sub>Seven of the twenty-three, picked for how much of the system they carry. The other sixteen are on <a href="https://gunjannnn30.github.io/">the portfolio</a>.</sub></div>
 
 <br/>
 
@@ -42,21 +42,19 @@ Nineteen projects so far, each with a live link or its source, a case file, and 
 <div align="center"><sub><b>02 · Fieldnote</b> &nbsp;·&nbsp; Python, CLIP, CLAP, Whisper, PostgreSQL &nbsp;·&nbsp; multimodal retrieval across text, images and audio &nbsp;·&nbsp; <a href="https://gunjannnn30.github.io/fieldnote/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/fieldnote">Code</a></sub></div>
 
 <br/>
+<a href="https://agentops-desk-ai.vercel.app"><img width="100%" alt="AgentOps Desk — a support agent investigates a refund ticket and waits for a person before anything runs" src="https://gunjannnn30.github.io/cover-agentops.svg" /></a>
+<div align="center"><sub><b>03 · AgentOps Desk</b> &nbsp;·&nbsp; Python, FastAPI, LangGraph, Next.js, PostgreSQL &nbsp;·&nbsp; a support agent cites policy and stops for a human before any refund runs &nbsp;·&nbsp; <a href="https://agentops-desk-ai.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/agentops-desk-ai">Code</a></sub></div>
+<br/>
 <a href="https://sentinelai-iota-swart.vercel.app"><img width="100%" alt="SentinelAI — A model gateway with PII checks, policy-based routing and a hash-chained audit log." src="https://gunjannnn30.github.io/cover-sentinelai.svg" /></a>
-<div align="center"><sub><b>03 · SentinelAI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL, Alembic &nbsp;·&nbsp; PII checks, policy routing, tamper-evident audit log &nbsp;·&nbsp; <a href="https://sentinelai-iota-swart.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sentinelai">Code</a></sub></div>
+<div align="center"><sub><b>04 · SentinelAI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL, Alembic &nbsp;·&nbsp; PII checks, policy routing, tamper-evident audit log &nbsp;·&nbsp; <a href="https://sentinelai-iota-swart.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/sentinelai">Code</a></sub></div>
 
 <br/>
 <a href="https://github.com/Gunjannnn30/mcp-security-gateway"><img width="100%" alt="MCP Security Gateway — A tool-call gateway prototype that checks permissions and flags anomalous activity, built as a final-year project." src="https://gunjannnn30.github.io/cover-mcp.svg" /></a>
-<div align="center"><sub><b>04 · MCP Security Gateway</b> &nbsp;·&nbsp; Python, MCP, Isolation Forest &nbsp;·&nbsp; tool permissions and anomaly scoring on every call &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/mcp-security-gateway">Code</a></sub></div>
+<div align="center"><sub><b>05 · MCP Security Gateway</b> &nbsp;·&nbsp; Python, MCP, Isolation Forest &nbsp;·&nbsp; tool permissions and anomaly scoring on every call &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/mcp-security-gateway">Code</a></sub></div>
 
 <br/>
-<a href="https://insync-ai-copilot.vercel.app"><img width="100%" alt="InSync — A call copilot for live microphone transcription, AI answers and browser-stored session notes." src="https://gunjannnn30.github.io/cover-insync.svg" /></a>
-<div align="center"><sub><b>05 · InSync</b> &nbsp;·&nbsp; TypeScript, React, Vite, Tailwind, Web Speech, Mermaid &nbsp;·&nbsp; live transcription and answers during a call &nbsp;·&nbsp; <a href="https://insync-ai-copilot.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/insync-ai-copilot">Code</a></sub></div>
-
-<br/>
-<a href="https://skill2career-frontend.vercel.app/"><img width="100%" alt="Skill2Career — Matches skills and résumés to roles with Gemini, backed by deterministic rules for the fallback." src="https://gunjannnn30.github.io/cover-skill2career.svg" /></a>
-<div align="center"><sub><b>06 · Skill2Career</b> &nbsp;·&nbsp; JavaScript, React, Node.js, MongoDB, Gemini &nbsp;·&nbsp; LLM matching with a rules-based fallback &nbsp;·&nbsp; <a href="https://skill2career-frontend.vercel.app/">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/skill2career-engine">Code</a></sub></div>
-
+<a href="https://gitdna-beta.vercel.app"><img width="100%" alt="GitDNA — reads a GitHub profile and links every claim to the file behind it" src="https://gunjannnn30.github.io/cover-gitdna.svg" /></a>
+<div align="center"><sub><b>06 · GitDNA</b> &nbsp;·&nbsp; Next.js, React, TypeScript, Vitest &nbsp;·&nbsp; every skill claim linked to the file that proves it, all in the browser &nbsp;·&nbsp; <a href="https://gitdna-beta.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/GitDna">Code</a></sub></div>
 <br/>
 <a href="https://productsignal-web.vercel.app"><img width="100%" alt="ProductSignal AI — Turns raw customer feedback into semantic themes, evidence-backed insights, RICE priorities and versioned PRDs." src="./assets/cover-productsignal.svg" /></a>
 <div align="center"><sub><b>07 · ProductSignal AI</b> &nbsp;·&nbsp; Python, FastAPI, Next.js, PostgreSQL + pgvector, Gemini &nbsp;·&nbsp; feedback in, semantic themes, insights, RICE priorities, versioned PRDs &nbsp;·&nbsp; <a href="https://productsignal-web.vercel.app">Live</a> &nbsp;·&nbsp; <a href="https://github.com/Gunjannnn30/ProductSignal-AI">Code</a></sub></div>
