@@ -26,7 +26,7 @@ Nineteen projects so far, each with a live link or its source, a case file, and 
 
 <div align="center">
 
-<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Projects: the six with the most depth"  src="./assets/sec-03-projects-v3.svg" /></a>
+<a href="https://gunjannnn30.github.io/" target="_blank"><img width="100%" alt="Projects: the seven with the most depth"  src="./assets/sec-03-projects-v3.svg" /></a>
 
 </div>
 
